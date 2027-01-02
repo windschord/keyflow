@@ -370,7 +370,9 @@ describe('MusicXML Parser - 入力堅牢化（TASK-091）', () => {
       'bomb.bin': bomb,
     });
     expect(() => parseMxl(zipped.buffer)).toThrow(MusicXMLParseError);
-  });
+    // 51MBのフィクスチャ圧縮はカバレッジ計測下で数秒かかるため（Node 22で約2.2秒、
+    // CIランナーでは既定の5秒を超える）、このテストのみ上限を延ばす。
+  }, 20_000);
 
   it('エントリ数が上限（1000件）を超える.mxlを拒否する', () => {
     // 極小エントリを大量に積んだZIPによるセントラルディレクトリ走査コスト増大を

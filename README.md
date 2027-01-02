@@ -112,7 +112,7 @@ Playwright             End-to-end tests against the real built app
 
 ### Prerequisites
 
-- Node.js 20.19+ or 22.12+ (developers only — end users do not need it)
+- Node.js 22.22.2+, 24.15+, or 26+ (developers only — end users do not need it)
 - npm 9+
 
 ### Setup

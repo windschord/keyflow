@@ -29,7 +29,7 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '20'
+          node-version: '22'
 
       # ビルドジョブでは素の `npm ci` を用いる（`--ignore-scripts` にしない）。
       # electron（`postinstall` でバイナリ取得）・esbuild はビルド成立に
@@ -63,7 +63,7 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '20'
+          node-version: '22'
 
       # build-windows と同じ理由で素の `npm ci` を用いる（上記コメント参照）。
       - name: Install dependencies

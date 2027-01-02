@@ -47,7 +47,8 @@
   },
   "overrides": {
     "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0"
+    "@typescript-eslint/parser": "^8.0.0",
+    "tar": "7.5.21"
   },
   "devDependencies": {
     "@electron-toolkit/preload": "^3.0.0",
@@ -79,7 +80,7 @@
     "textlint-rule-preset-ja-technical-writing": "^12.0.2",
     "typescript": "^5.5.0",
     "typescript-eslint": "^8.67.0",
-    "vite": "^8.2.1",
+    "vite": "^8.4.6",
     "vitest": "^4.1.11"
   }
 }
